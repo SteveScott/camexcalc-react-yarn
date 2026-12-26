@@ -1,0 +1,11 @@
+{
+  "appId": "com.bpp.camexcalc",
+  "appName": "CamExCalc",
+  "webDir": "build",
+  "backgroundColor": "#1a0f0a",
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}

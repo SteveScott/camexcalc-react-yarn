@@ -7,11 +7,11 @@ const Contact = () => {
     const username = "stevescott517"
     const hostname = 'gmail.com'
 
-    const linkText = `${username}@@${hostname}`
-    const mailTo = `mailto: ${username}@@${hostname}`
+    const linkText = `${username}@${hostname}`
+    const mailTo = `mailto:${username}@${hostname}`
 
     return (
-        <main class="content">
+        <main className="content">
             <br />
             <p> For questions you may reach me at the following address:</p>
             <a href={mailTo}>{linkText}</a>

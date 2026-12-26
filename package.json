@@ -1,14 +1,19 @@
 {
   "name": "camexcalc-react-yarn",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "engines": {
     "node": ">=26"
   },
   "dependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.14.5",
+    "@capacitor/android": "^8.5.1",
+    "@capacitor/app": "^8.1.1",
+    "@capacitor/core": "^8.5.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
+    "@fontsource/herr-von-muellerhoff": "^6.0.0",
+    "@fontsource/yellowtail": "^6.0.0",
     "@material-ui/core": "^4.12.4",
     "@mui/material": "^6.2.1",
     "@radix-ui/react-label": "^2.1.1",
@@ -38,7 +43,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "icons": "node scripts/icons.mjs",
+    "android:sync": "react-scripts build && cap sync android"
   },
   "eslintConfig": {
     "extends": [
@@ -57,5 +64,16 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.0",
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^react-router-dom$": "<rootDir>/node_modules/react-router-dom/dist/index.js",
+      "^react-router/dom$": "<rootDir>/node_modules/react-router/dist/development/dom-export.js",
+      "^react-router$": "<rootDir>/node_modules/react-router/dist/development/index.js"
+    }
   }
 }

@@ -1,9 +1,10 @@
 import React from 'react';
 import { render, screen } from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
 import Home from './pages/Home';
 
 test('renders the calculator sliders with their initial values', () => {
-  render(<Home />);
+  render(<Home />, { wrapper: MemoryRouter });
 
   expect(screen.getByRole('slider', { name: /aperture/i })).toBeInTheDocument();
   expect(screen.getByRole('slider', { name: /shutter speed/i })).toBeInTheDocument();

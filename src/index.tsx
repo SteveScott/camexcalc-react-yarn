@@ -1,5 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import '@fontsource/herr-von-muellerhoff/latin-400.css';
+import '@fontsource/yellowtail/latin-400.css';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';

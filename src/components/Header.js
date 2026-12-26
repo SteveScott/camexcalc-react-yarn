@@ -1,29 +1,42 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 
-const Header = () => (
-  <header>
-    <nav class="navbar navbar-inverse navbar-fixed-top">
-        <div class="container">
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand title" href="/">Camera Exposure Calculator</a>
-            </div>
-            <div class="navbar-collapse collapse">
-                <ul class="nav navbar-nav" id="nav-dropdown">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/About">About</a></li>
-                    <li><a href="/Contact">Contact</a></li>
-                </ul>
-            </div>
+// Bootstrap's own menu toggle needs jQuery, which this site doesn't load, so
+// the open/closed state lives here.
+const Header = () => {
+  const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
+
+  return (
+    <header>
+      <nav className="navbar navbar-inverse navbar-fixed-top">
+        <div className="container">
+          <div className="navbar-header">
+            <button
+              type="button"
+              className="navbar-toggle"
+              aria-expanded={open}
+              aria-controls="main-menu"
+              onClick={() => setOpen(!open)}
+            >
+              <span className="sr-only">Toggle navigation</span>
+              <span className="icon-bar"></span>
+              <span className="icon-bar"></span>
+              <span className="icon-bar"></span>
+            </button>
+            <Link className="navbar-brand title" to="/" onClick={close}>Camera Exposure Calculator</Link>
+          </div>
+          <div id="main-menu" className={`navbar-collapse collapse${open ? ' in' : ''}`}>
+            <ul className="nav navbar-nav" id="nav-dropdown">
+              <li><Link to="/" onClick={close}>Home</Link></li>
+              <li><Link to="/About" onClick={close}>About</Link></li>
+              <li><Link to="/Contact" onClick={close}>Contact</Link></li>
+            </ul>
+          </div>
         </div>
-    </nav>
-  </header>
-);
-
+      </nav>
+    </header>
+  );
+};
 
 export default Header;

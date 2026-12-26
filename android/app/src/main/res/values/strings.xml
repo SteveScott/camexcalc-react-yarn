@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CamExCalc</string>
+    <string name="title_activity_main">CamExCalc</string>
+    <string name="package_name">com.bpp.camexcalc</string>
+    <string name="custom_url_scheme">com.bpp.camexcalc</string>
+</resources>

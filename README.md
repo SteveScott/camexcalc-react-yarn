@@ -33,6 +33,14 @@ Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
+### `yarn android:sync`
+
+Builds the site and copies it into the Android app. See [docs/android.md](docs/android.md).
+
+### `yarn icons`
+
+Redraws the website and Android icons from `scripts/icons.mjs`.
+
 ### `yarn eject`
 
 **Note: this is a one-way operation. Once you `eject`, you can’t go back!**

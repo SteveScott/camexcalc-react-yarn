@@ -3,7 +3,7 @@ import React from 'react';
 import Footer from './../components/Footer';
 
 const About = () => (
-    <main class="content">
+    <main className="content">
         <div style={{margin: '10px', backgroundColor: 'rgba(0,0,0,0.5)', padding: '5px'}}>
             <p>Sometimes your camera doesn't have a light meter. This tool is for you!</p>
             <p>
